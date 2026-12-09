@@ -7,18 +7,25 @@ A quiz about Albania and Kosovo. Players need to answer multiple-choice question
 
 ## How to run it
 
+### With Docker
+
+docker run -d --name things -p 8080:8000 irzaa/team-10:v1
+
+Then open http://localhost:8080.
+
+Or build it yourself: docker build -t things:dev .
+
+### Without Docker
+
 You need Python 3.10 or newer.
 
-```bash
 python3 -m venv .venv
-source .venv/bin/activate          # Windows: .venv\Scripts\activate
+source .venv/bin/activate
+# Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 uvicorn app.main:app --reload
-```
 
-Then open http://127.0.0.1:8000 in your browser. Stop it with `Ctrl+C`.
-
-The quiz scores are kept in memory: after restarting the app, the high score list will be empty again.
+Then open http://127.0.0.1:8000 in your browser. Stop it with Ctrl+C.
 
 ## Team
 

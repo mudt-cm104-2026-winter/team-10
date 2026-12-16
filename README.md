@@ -91,3 +91,4 @@ uvicorn app.main:app --reload
 - 2026-12-16: ai8-tp, ChatGPT, assistance with quiz functionality and score submission. Verified through browser testing.
 - 2026-12-16: ai8-tp, ChatGPT, guidance on Git commands and PR reviews. Verified on GitHub.
 - 2026-12-16: ai8-tp, ChatGPT, assistance with technical documentation. Checked against the project configuration.
+- 2026-12-16: 1rza, Claude, assistance with environment configuration, Docker Compose, documentation, PR reviews and image preparation. Verified by running the stack and checking the Compose configuration.

@@ -7,6 +7,13 @@ A quiz about Albania and Kosovo. Players need to answer multiple-choice question
 
 ## How to run it
 
+### With Docker Compose
+
+    cp .env.example .env
+    docker compose up -d
+
+Then open http://localhost:8080.
+
 ### With Docker
 
 docker run -d --name things -p 8080:8000 irzaa/team-10:v1
@@ -55,3 +62,4 @@ Then open http://127.0.0.1:8000 in your browser. Stop it with Ctrl+C.
 - 2026-11-16: ChatGPT (OpenAI), used for guidance on Git commands, creating issues and pull requests, and updating the README. Checked by comparing the instructions with the course assessment checklist and verifying changes in VS Code and GitHub.
 - 2026-11-16: ChatGPT (OpenAI), used for suggestions on adapting the original HTML homepage into an Albania and Kosovo quiz introduction. Checked by reviewing the HTML changes in VS Code and the pull request diff on GitHub.
 - 2026-11-17: ChatGPT (Open AI), used to help draft and improve quiz questions for the Albanian and Kosovo Quiz. Checked by reviewing the questions for accuracy and making sure they matched the project requirements.
+ 

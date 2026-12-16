@@ -35,11 +35,27 @@
         <section id="results" style="display:none;">
             <h2>Quiz Complete!</h2>
             <p id="final-score"></p>
+            <form action="/add" method="post">
+    <label for="person">Your name:</label>
+    <input id="person" name="person" required>
+    <input type="hidden" id="saved-score" name="thing">
+    <button type="submit">Save Score</button>
+</form>
 
             <button onclick="restartQuiz()">
                 Play Again
             </button>
         </section>
+        <section id="leaderboard">
+    <h2>Saved Scores</h2>
+    <ul>
+        {% for entry in entries %}
+        <li>{{ entry.person }}: {{ entry.thing }}</li>
+        {% else %}
+        <li>No scores saved yet.</li>
+        {% endfor %}
+    </ul>
+</section>
     </main>
 
     <script>
@@ -252,6 +268,8 @@
                 .textContent =
                 "You scored " + score +
                 " out of " + questions.length + "!";
+                document.getElementById("saved-score").value =
+    score + "/" + questions.length;
         }
 
         function restartQuiz() {

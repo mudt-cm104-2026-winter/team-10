@@ -9,30 +9,50 @@ A quiz about Albania and Kosovo. Players need to answer multiple-choice question
 
 ### With Docker Compose
 
-    cp .env.example .env
-    docker compose up -d
+For a fresh clone:
+
+```bash
+cp .env.example .env
+docker compose up -d --build
+```
 
 Then open http://localhost:8080.
 
-### With Docker
+If a .env file already exists, keep it instead of overwriting it.
 
-docker run -d --name things -p 8080:8000 irzaa/team-10:v1
+To stop the stack:
 
-Then open http://localhost:8080.
+```bash
+docker compose down
+```
 
-Or build it yourself: docker build -t things:dev .
+Saved scores remain in the named volume.
+
+### Docker Hub image
+
+The Stage 2 application image is named:
+
+`irzaa/team-10:stage-2`
 
 ### Without Docker
 
-You need Python 3.10 or newer.
+You need Python 3.10 or newer and a running PostgreSQL database.
 
+```bash
 python3 -m venv .venv
 source .venv/bin/activate
-# Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-uvicorn app.main:app --reload
+```
 
-Then open http://127.0.0.1:8000 in your browser. Stop it with Ctrl+C.
+Set the DATABASE_URL environment variable using your
+PostgreSQL connection details, then run:
+
+```bash
+uvicorn app.main:app --reload
+```
+
+Open http://127.0.0.1:8000 in your browser.
+Stop the application with Ctrl+C.
 
 ## Team
 
@@ -62,4 +82,9 @@ Then open http://127.0.0.1:8000 in your browser. Stop it with Ctrl+C.
 - 2026-11-16: ChatGPT (OpenAI), used for guidance on Git commands, creating issues and pull requests, and updating the README. Checked by comparing the instructions with the course assessment checklist and verifying changes in VS Code and GitHub.
 - 2026-11-16: ChatGPT (OpenAI), used for suggestions on adapting the original HTML homepage into an Albania and Kosovo quiz introduction. Checked by reviewing the HTML changes in VS Code and the pull request diff on GitHub.
 - 2026-11-17: ChatGPT (Open AI), used to help draft and improve quiz questions for the Albanian and Kosovo Quiz. Checked by reviewing the questions for accuracy and making sure they matched the project requirements.
+- 2026-11-17: ai8-tp, ChatGPT, assistance with implementing multiple-choice quiz questions in HTML and JavaScript. Checked by testing the quiz functionality.
+- 2026-12-16: ai8-tp, ChatGPT, assistance with Docker Compose and database configuration. Verified through local testing.
+- 2026-12-16: ai8-tp, ChatGPT, assistance with quiz functionality and score submission. Verified through browser testing.
+- 2026-12-16: ai8-tp, ChatGPT, guidance on Git commands and PR reviews. Verified on GitHub.
+- 2026-12-16: ai8-tp, ChatGPT, assistance with technical documentation. Checked against the project configuration.
  

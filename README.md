@@ -3,7 +3,7 @@
 
 ## What this is
 
-A quiz about Albania and Kosovo. Players need to answer multiple-choice questions about history, geography and culture. The app saves each player's name and score and shows a high score list, sorted from best to worst.
+A quiz about Albania and Kosovo. Players need to answer multiple-choice questions about history, geography and culture. After the quiz, players can save their name and score, and the page shows all saved scores.
 
 ## How to run it
 

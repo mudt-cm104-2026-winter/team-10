@@ -3,9 +3,16 @@
 
 ## What this is
 
-A quiz about Albania and Kosovo. Players need to answer multiple-choice questions about history, geography and culture. The app saves each player's name and score and shows a high score list, sorted from best to worst.
+A quiz about Albania and Kosovo. Players need to answer multiple-choice questions about history, geography and culture. After the quiz, players can save their name and score, and the page shows all saved scores.
 
 ## How to run it
+
+### With Docker Compose
+
+    cp .env.example .env
+    docker compose up -d
+
+Then open http://localhost:8080.
 
 ### With Docker
 
@@ -55,3 +62,4 @@ Then open http://127.0.0.1:8000 in your browser. Stop it with Ctrl+C.
 - 2026-11-16: ChatGPT (OpenAI), used for guidance on Git commands, creating issues and pull requests, and updating the README. Checked by comparing the instructions with the course assessment checklist and verifying changes in VS Code and GitHub.
 - 2026-11-16: ChatGPT (OpenAI), used for suggestions on adapting the original HTML homepage into an Albania and Kosovo quiz introduction. Checked by reviewing the HTML changes in VS Code and the pull request diff on GitHub.
 - 2026-11-17: ChatGPT (Open AI), used to help draft and improve quiz questions for the Albanian and Kosovo Quiz. Checked by reviewing the questions for accuracy and making sure they matched the project requirements.
+ 

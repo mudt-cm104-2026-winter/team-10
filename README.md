@@ -7,12 +7,46 @@ A quiz about Albania and Kosovo. Players need to answer multiple-choice question
 
 ## How to run it
 
-### With Docker Compose
+### With Docker Compose (recommended)
+
+Make sure Docker Desktop is running.
+
+Copy the example environment file:
 
     cp .env.example .env
-    docker compose up -d
 
-Then open http://localhost:8080.
+Edit `.env` and set your database password.
+
+Start the application and database:
+
+    docker compose up -d --build
+
+Open the application in your browser:
+
+http://localhost:8080
+
+To stop the services:
+
+    docker compose down
+
+The database data is stored in a named Docker volume and is preserved when the containers are removed.
+
+### Without Docker
+
+You need Python 3.10 or newer and a running PostgreSQL database.
+
+Create and activate a virtual environment:
+
+    python3 -m venv .venv
+    source .venv/bin/activate
+
+Install the dependencies:
+
+    pip install -r requirements.txt
+
+Configure the DATABASE_URL environment variable to connect to your PostgreSQL database, then start the application:
+
+    uvicorn app.main:app --reload
 
 ### With Docker
 
@@ -62,4 +96,4 @@ Then open http://127.0.0.1:8000 in your browser. Stop it with Ctrl+C.
 - 2026-11-16: ChatGPT (OpenAI), used for guidance on Git commands, creating issues and pull requests, and updating the README. Checked by comparing the instructions with the course assessment checklist and verifying changes in VS Code and GitHub.
 - 2026-11-16: ChatGPT (OpenAI), used for suggestions on adapting the original HTML homepage into an Albania and Kosovo quiz introduction. Checked by reviewing the HTML changes in VS Code and the pull request diff on GitHub.
 - 2026-11-17: ChatGPT (Open AI), used to help draft and improve quiz questions for the Albanian and Kosovo Quiz. Checked by reviewing the questions for accuracy and making sure they matched the project requirements.
- 
+- 2026-12-16: ChatGPT (OpenAI), used for guidance on creating the application architecture and operations documentation, updating README instructions, and Git/GitHub workflow. Checked by comparing the documentation with compose.yaml, Docker configuration, and the project files. 

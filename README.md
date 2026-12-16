@@ -31,42 +31,35 @@ To stop the services:
 
 The database data is stored in a named Docker volume and is preserved when the containers are removed.
 
+### With Docker
+
+```bash
+docker run -d --name things -p 8080:8000 irzaa/team-10:stage-2
+```
+
+Then open http://localhost:8080.
+
+Or build it yourself:
+
+```bash
+docker build -t things:dev .
+```
+
 ### Without Docker
 
 You need Python 3.10 or newer and a running PostgreSQL database.
 
-Create and activate a virtual environment:
-
-    python3 -m venv .venv
-    source .venv/bin/activate
-
-Install the dependencies:
-
-    pip install -r requirements.txt
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
 
 Configure the DATABASE_URL environment variable to connect to your PostgreSQL database, then start the application:
 
-    uvicorn app.main:app --reload
-
-### With Docker
-
-docker run -d --name things -p 8080:8000 irzaa/team-10:v1
-
-Then open http://localhost:8080.
-
-Or build it yourself: docker build -t things:dev .
-
-### Without Docker
-
-You need Python 3.10 or newer.
-
-python3 -m venv .venv
-source .venv/bin/activate
-# Windows: .venv\Scripts\activate
-pip install -r requirements.txt
+```bash
 uvicorn app.main:app --reload
-
-Then open http://127.0.0.1:8000 in your browser. Stop it with Ctrl+C.
+```
 
 ## Team
 
@@ -96,4 +89,5 @@ Then open http://127.0.0.1:8000 in your browser. Stop it with Ctrl+C.
 - 2026-11-16: ChatGPT (OpenAI), used for guidance on Git commands, creating issues and pull requests, and updating the README. Checked by comparing the instructions with the course assessment checklist and verifying changes in VS Code and GitHub.
 - 2026-11-16: ChatGPT (OpenAI), used for suggestions on adapting the original HTML homepage into an Albania and Kosovo quiz introduction. Checked by reviewing the HTML changes in VS Code and the pull request diff on GitHub.
 - 2026-11-17: ChatGPT (Open AI), used to help draft and improve quiz questions for the Albanian and Kosovo Quiz. Checked by reviewing the questions for accuracy and making sure they matched the project requirements.
-- 2026-12-16: ChatGPT (OpenAI), used for guidance on creating the application architecture and operations documentation, updating README instructions, and Git/GitHub workflow. Checked by comparing the documentation with compose.yaml, Docker configuration, and the project files. 
+- 2026-12-16: ChatGPT (OpenAI),  for guidance on creating the application architecture and operations documentation, updating README instructions, and Git/GitHub workflow. Checked by comparing the documentation with compose.yaml, Docker configuration, and the project files. 
+- 2026-12-16: ChatGPT (OpenAI), used by @tea-7 for guidance on creating the application architecture and operations documentation, updating README instructions, and Git/GitHub workflow. Checked by comparing the documentation with compose.yaml, Docker configuration, and the project files. 

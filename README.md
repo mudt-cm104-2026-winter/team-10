@@ -31,19 +31,15 @@ To stop the services:
 
 The database data is stored in a named Docker volume and is preserved when the containers are removed.
 
-### With Docker
+### Docker Hub image
 
-```bash
-docker run -d --name things -p 8080:8000 irzaa/team-10:stage-2
-```
+The Stage 2 application image is:
 
-Then open http://localhost:8080.
+`irzaa/team-10:stage-2`
 
-Or build it yourself:
-
-```bash
-docker build -t things:dev .
-```
+The application requires PostgreSQL, so it should be
+started using Docker Compose rather than a standalone
+docker run command.
 
 ### Without Docker
 
@@ -90,3 +86,9 @@ uvicorn app.main:app --reload
 - 2026-11-16: ChatGPT (OpenAI), used for suggestions on adapting the original HTML homepage into an Albania and Kosovo quiz introduction. Checked by reviewing the HTML changes in VS Code and the pull request diff on GitHub.
 - 2026-11-17: ChatGPT (Open AI), used to help draft and improve quiz questions for the Albanian and Kosovo Quiz. Checked by reviewing the questions for accuracy and making sure they matched the project requirements.
 - 2026-12-16: ChatGPT (OpenAI), used by @tea-7 for guidance on creating the application architecture and operations documentation, updating README instructions, and Git/GitHub workflow. Checked by comparing the documentation with compose.yaml, Docker configuration, and the project files. 
+- 2026-11-17: ai8-tp, ChatGPT, assistance with implementing multiple-choice quiz questions in HTML and JavaScript (PR #22). Checked by testing the quiz functionality.
+- 2026-12-16: ai8-tp, ChatGPT, assistance with Docker Compose and database configuration. Verified through local testing.
+- 2026-12-16: ai8-tp, ChatGPT, assistance with quiz functionality and score submission. Verified through browser testing.
+- 2026-12-16: ai8-tp, ChatGPT, guidance on Git commands and PR reviews. Verified on GitHub.
+- 2026-12-16: ai8-tp, ChatGPT, assistance with technical documentation. Checked against the project configuration.
+- 2026-12-16: 1rza, Claude, assistance with environment configuration, Docker Compose, documentation, PR reviews and image preparation. Verified by running the stack and checking the Compose configuration.

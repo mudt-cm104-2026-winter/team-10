@@ -6,7 +6,7 @@ The Albania and Kosovo Quiz application uses a two-tier architecture.
 
 ### 1. Application Tier
 
-The application tier runs the FastAPI web application using Uvicorn. It handles user requests, displays the quiz pages, processes quiz answers, and communicates with the database.
+The application tier runs the FastAPI web application using Uvicorn. It handles user requests, displays the quiz pages, receives submitted scores, and communicates with the database. Quiz answers are processed using JavaScript in the browser.
 
 ### 2. Database Tier
 
